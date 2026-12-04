@@ -24,4 +24,14 @@ links:
       url: https://arxiv.org/abs/2310.15234
     - label: Maltz et al. 2025 (galaxy-halo)
       url: https://arxiv.org/abs/2410.24082
+    - label: Appleby et al. 2023 (CGM)
+      url: https://arxiv.org/abs/2301.02001
+    - label: Filipp et al. 2025 (subhalo mass functions from images)
+      url: https://arxiv.org/abs/2510.14766
+    - label: Pandey et al. 2025 (Galactification, transformers)
+      url: https://arxiv.org/abs/2511.08438
+    - label: Lee et al. 2026 (BIND, field-level emulation)
+      url: https://arxiv.org/abs/2609.10709
+    - label: Lovell et al. 2026 (emulating distribution functions)
+      url: https://arxiv.org/abs/2604.17981
 ---

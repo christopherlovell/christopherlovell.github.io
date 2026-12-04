@@ -11,7 +11,7 @@ links:
   papers:
     - label: Lovell et al. 2018 (Characterising and Identifying)
       url: http://adsabs.harvard.edu/abs/2018MNRAS.474.4612L
-    - label: Loell et al. 2021 (FLARES)
+    - label: Lovell et al. 2021 (FLARES)
       url: https://arxiv.org/abs/2004.07283
     - label: Chen et al. 2023
       url: https://ui.adsabs.harvard.edu/abs/2023MNRAS.518.1378C
